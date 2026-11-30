@@ -1,0 +1,13 @@
+{
+	"name": "discord-memo",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"keywords": ["dupin-extension"],
+	"dupin": {
+		"title": "Discord Memo",
+		"keyword": "discord-memo",
+		"icon": "sf:puzzlepiece.extension",
+		"main": "src/main.ts"
+	}
+}
