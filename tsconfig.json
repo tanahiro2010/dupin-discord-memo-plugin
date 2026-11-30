@@ -10,7 +10,8 @@
 		"isolatedModules": true,
 		"verbatimModuleSyntax": true,
 		"erasableSyntaxOnly": true,
-		"allowImportingTsExtensions": true
+		"allowImportingTsExtensions": true,
+		"allowJs": true
 	},
 	"include": ["src", "dupin.d.ts"]
 }
