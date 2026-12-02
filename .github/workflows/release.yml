@@ -25,7 +25,10 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - name: Fetch the framework repository over HTTPS
+        run: git config --global url."https://github.com/".insteadOf "ssh://git@github.com/"
       - run: npm ci
+      - run: npm run typecheck
       - run: npm run check
       - run: npm test
       - name: Verify tag and package versions

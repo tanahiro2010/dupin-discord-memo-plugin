@@ -1,22 +1,31 @@
 {
 	"name": "discord-memo",
-	"version": "0.1.0",
+	"version": "0.1.2",
 	"private": true,
 	"type": "module",
 	"keywords": ["dupin-extension"],
-	"files": ["src/", "fixtures/", "dupin.d.ts", "README.md", "tsconfig.json"],
+	"files": ["dist/", "src/", "tests/", "fixtures/", "dupin.d.ts", "README.md", "tsconfig.json"],
+	"source": "src/extension.ts",
+	"engines": { "node": ">=22.18" },
 	"scripts": {
-		"check": "tsc --noEmit -p tsconfig.json",
-		"test": "node --test .tests/*.test.mjs"
+		"build": "dupin-fw build",
+		"check": "dupin-fw check",
+		"dev": "dupin-fw dev",
+		"test": "node --test \"tests/**/*.test.ts\"",
+		"typecheck": "tsc --noEmit"
+	},
+	"dependencies": {
+		"@dupin/framework": "git+https://github.com/tanahiro2010/dupin-extension-framework.git#8b0c7eb085a1c6790f5d25675cf482207a045716"
 	},
 	"devDependencies": {
-		"typescript": "5.9.3"
+		"@types/node": "^22.0.0",
+		"typescript": "^5.9.0"
 	},
 	"dupin": {
 		"title": "Discord Memo",
 		"keyword": "dis",
 		"icon": "sf:paperplane",
-		"main": "src/main.ts",
+		"main": "dist/main.js",
 		"emptyQuery": true,
 		"capabilities": {
 			"http": [

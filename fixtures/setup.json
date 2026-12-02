@@ -11,13 +11,19 @@
 	},
 	"steps": [
 		{
-			"query": "dis setup",
+			"query": "setup",
 			"expect": {
 				"rows": [
 					{
+						"actions": [
+							{
+								"push": { "state": {}, "view": "setup_webhook" },
+								"title": "Discord Memo setup"
+							}
+						],
 						"id": "#0",
 						"title": "Set up Discord webhook",
-						"subtitle": "Choose to enter or change the webhook URL"
+						"subtitle": "Paste the full webhook URL copied from Discord"
 					}
 				],
 				"selected": 0
