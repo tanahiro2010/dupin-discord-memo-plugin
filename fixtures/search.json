@@ -1,6 +1,6 @@
 {
 	"fixture": 1,
-	"description": "Greets the name typed after the keyword, and Enter copies the greeting.",
+	"description": "Shows how to configure Discord Memo.",
 	"environment": {
 		"now": "2026-01-01T09:00:00Z",
 		"seed": 1,
@@ -14,30 +14,22 @@
 	},
 	"steps": [
 		{
-			"query": "Dupin",
+			"query": "",
 			"expect": {
 				"rows": [
 					{
 						"actions": [
 							{
-								"copy": "Hello, Dupin!",
-								"title": "Copy"
+								"push": { "state": {}, "view": "setup_webhook" },
+								"title": "Discord Memo setup"
 							}
 						],
 						"id": "#0",
-						"subtitle": "Enter copies it",
-						"title": "Hello, Dupin!"
+						"subtitle": "Paste the full webhook URL copied from Discord",
+						"title": "Set up Discord webhook"
 					}
 				],
 				"selected": 0
-			}
-		},
-		{
-			"activate": "Copy",
-			"expect": {
-				"effect": {
-					"copy": "Hello, Dupin!"
-				}
 			}
 		}
 	]
