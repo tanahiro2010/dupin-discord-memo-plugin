@@ -2,16 +2,15 @@
 	"compilerOptions": {
 		"target": "ES2023",
 		"lib": ["ES2023"],
-		"types": [],
 		"module": "ESNext",
-		"moduleResolution": "Bundler",
+		"moduleResolution": "bundler",
+		"types": ["node"],
 		"strict": true,
-		"noEmit": true,
-		"isolatedModules": true,
 		"verbatimModuleSyntax": true,
 		"erasableSyntaxOnly": true,
 		"allowImportingTsExtensions": true,
-		"allowJs": true
+		"noEmit": true,
+		"skipLibCheck": true
 	},
-	"include": ["src", "dupin.d.ts"]
+	"include": ["src", "tests", "dupin.d.ts"]
 }
