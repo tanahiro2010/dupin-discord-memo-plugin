@@ -13,7 +13,7 @@ Webhook URL は Dupin の extension 専用暗号化ストレージに保存し�
 
 ## 開発
 
-この extension は framework の `src/extension.ts` から `dist/main.js` を生成します。Dupin はインストール時にビルドしないため、`dist/main.js` をリポジトリに含めます。Framework は未公開のため、`package.json` で Git commit に固定しています。
+この extension は framework の標準 entry `src/index.ts` から `dist/main.js` を生成します。Dupin はインストール時にビルドしないため、`dist/main.js` をリポジトリに含めます。Framework は未公開のため、`package.json` で Git commit に固定しています。
 
 Node.js 22.18 以降を使います。
 
