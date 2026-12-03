@@ -5,7 +5,7 @@
 	"type": "module",
 	"keywords": ["dupin-extension"],
 	"files": ["dist/", "src/", "tests/", "fixtures/", "dupin.d.ts", "README.md", "tsconfig.json"],
-	"source": "src/extension.ts",
+	"source": "src/index.ts",
 	"engines": { "node": ">=22.18" },
 	"scripts": {
 		"build": "dupin-fw build",
@@ -15,7 +15,7 @@
 		"typecheck": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@dupin/framework": "git+https://github.com/tanahiro2010/dupin-extension-framework.git#8b0c7eb085a1c6790f5d25675cf482207a045716"
+		"@dupin/framework": "git+https://github.com/tanahiro2010/dupin-extension-framework.git#c4fef8093950fef4c614ac8b269a28ddceff6d1a"
 	},
 	"devDependencies": {
 		"@types/node": "^22.0.0",

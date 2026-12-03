@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { createTestClient } from '@dupin/framework/testing'
-import extension from '../src/extension.ts'
+import extension from '../src/index.ts'
 
 const webhookUrl = 'https://discord.com/api/webhooks/123456789012345678/token-value?wait=true'
 
